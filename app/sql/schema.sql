@@ -5,11 +5,8 @@ COLLATE utf8mb4_unicode_ci;
 USE ecommerce;
 
 CREATE TABLE IF NOT EXISTS categorie (
-
     id INT AUTO_INCREMENT PRIMARY KEY,
-
     nom VARCHAR(100) NOT NULL
-
 );
 
 INSERT INTO categorie (nom)
