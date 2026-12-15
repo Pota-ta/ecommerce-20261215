@@ -7,10 +7,9 @@
 ---
 
 ## 1. Identification
-
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
+| Promotion / groupe |P19 B |
 | Date du TD | |
 | Dépôt Git (URL) | https://... |
 | Branche rendue | `main` |
@@ -21,8 +20,8 @@
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 |ANDRIATSILAVO|Fitiavana|ETU004832|loveandriatsilavo@gmail.com|Pota-ta et loveandriatsilavo@gmail.com|
+| 2 |RANJANAVALONA |Miangola Natty|ETU004834|miangolanatty@gmail.com |Natty216 et miangolanatty@gmail.com|
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
