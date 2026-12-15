@@ -1,0 +1,30 @@
+# Dependencies
+/vendor/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# PHP runtime and cache files
+*.log
+*.cache
+cache/
+.phpunit.cache/
+
+# Uploaded and generated files
+/public/uploads/*
+!/public/uploads/.gitkeep
+/data/*
+!/data/.gitkeep
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
