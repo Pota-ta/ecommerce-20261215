@@ -48,12 +48,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
-|---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+| Date                   | Début | Fin   | Auteur      | Étape | Travail réalisé                                                           | Fichiers touchés                                                                   | Commit(s)   | Résultat (OK, partiel, bloqué) |
+| ---------------------- | ------ | ----- | ----------- | ------ | --------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------- | -------------------------------- |
+| *Exemple* 15/12/2026 | 08:30  | 09:10 | Prénom NOM | 1      | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                               |
+|                        |        |       |             |        |                                                                             |                                                                                     |             |                                  |
+|                        |        |       |             |        |                                                                             |                                                                                     |             |                                  |
+|                        |        |       |             |        |                                                                             |                                                                                     |             |                                  |
 
 ---
 
@@ -117,17 +117,17 @@ Un bloc par prompt. Copier le modèle.
 ### Récapitulatif des prompts
 
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
-|---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| --- | ------ | ------ | ----------------------------------------------- | ------ |
+| 1   |        |        |                                                 |        |
+| 2   |        |        |                                                 |        |
 
 ---
 
 ## 5. Difficultés rencontrées
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
-|---|---|---|---|---|---|---|
-| | | | | | | |
+| ---- | ------ | ------ | ---------------------------------- | -------------- | ------------------- | ----------------------------------------------------- |
+|      |        |        |                                    |                |                     |                                                       |
 
 ---
 
@@ -142,33 +142,33 @@ git shortlog -sne --all
 ```
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
-|---|---|---|---|
-| | | | |
-| | | | |
+| ------ | ----------------- | ---------------------------- | ------------------- |
+|        |                   |                              |                     |
+|        |                   |                              |                     |
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
-| Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
-|---|---|---|
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | | |
-| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | | |
-| Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? | | |
-| Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | | |
+| Question                                                                                         | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
+| ------------------------------------------------------------------------------------------------ | ------------------------- | ------------------------- |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ?   |                           |                           |
+| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? |                           |                           |
+| Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ?           |                           |                           |
+| Quelle partie du code a été la plus difficile à écrire, et pourquoi ?                        |                           |                           |
 
 ---
 
 ## 7. Auto-évaluation
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
-|---|---|---|
-| 0 | | |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
+| ------ | ---------------------------- | --------------------------------- |
+| 0      |                              |                                   |
+| 1      |                              |                                   |
+| 2      |                              |                                   |
+| 3      |                              |                                   |
+| 4      |                              |                                   |
+| 5      |                              |                                   |
+| 6      |                              |                                   |
+| 7      |                              |                                   |
 
 ---
 
@@ -183,4 +183,3 @@ git shortlog -sne --all
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
 - [ ] Chaque prompt IA figure dans la section 4, avec son auteur
 - [ ] Les lignes d'exemple ont été supprimées
-
